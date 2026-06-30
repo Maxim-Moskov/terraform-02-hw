@@ -5,7 +5,7 @@
 ## Окружение и подготовка
 
 - Terraform `1.12.2` (версия удовлетворяет `~>1.12.0` из `providers.tf`).
-- Провайдер `yandex-cloud/yandex` качается через зеркало Yandex (в `~/.terraformrc` настроен `network_mirror`), т.к. из Казахстана прямой доступ к реестру нестабилен.
+- Провайдер `yandex-cloud/yandex` качается через зеркало Yandex (в `~/.terraformrc` настроен `network_mirror`).
 - Авторизация Terraform — через **сервисный аккаунт** `terraform-sa` (роль `editor`) и его авторизованный ключ `key.json`. Ключ лежит рядом с проектом и **добавлен в `.gitignore`** (в git не попадает). Путь к ключу вынесен в переменную `service_account_key_file`.
 - Секреты (`cloud_id`, `folder_id`, публичный ssh-ключ) заданы в `personal.auto.tfvars` — этот файл в `.gitignore`.
 
