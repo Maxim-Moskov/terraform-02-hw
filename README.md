@@ -34,8 +34,6 @@
 
 **Исправил** на рабочую комбинацию: платформа `standard-v3`, `cores = 2`, `core_fraction = 20`, `memory = 1`. При этом `preemptible = true` оставил, так что ВМ остаётся бюджетной.
 
-![Ошибка платформы при apply](img/02b-task1-platform-error.png)
-
 ### План и применение
 
 После исправления `terraform plan` отработал чисто, а `terraform apply` создал сеть, подсеть и ВМ:
